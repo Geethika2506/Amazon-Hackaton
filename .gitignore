@@ -1,25 +1,214 @@
-# Python cache and compiled files
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# ============================================================================
+# .gitignore for Amazon Hackathon Data Science Project
+# ============================================================================
 
-# Virtual environment
-.venv/
+# ============================================================================
+# DATASETS & DATA FILES (Usually Large)
+# ============================================================================
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.json
+*.jsonl
 
-# Dataset / cache
+# Specific data files in your project
+document.csv
+errors_test.csv
+errors_train.csv
+raw_data.pkl
 dataset/
-cache/
 
-# Jupyter checkpoints
+# Keep specific small config files if needed (uncomment if you have them)
+# !config.json
+# !small_sample.csv
+
+# ============================================================================
+# MODEL FILES & OUTPUTS
+# ============================================================================
+*.model
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.pth
+*.pt
+*.onnx
+*.pb
+*.bin
+*.safetensors
+
+# Output directories
+output/
+outputs/
+results/
+predictions/
+submissions/
+checkpoints/
+models/
+trained_models/
+src/output/
+src/outputs/
+
+# Specific output files
+*_final.csv
+*_submission.csv
+*_predictions.csv
+errors_*.csv
+
+# ============================================================================
+# JUPYTER NOTEBOOK
+# ============================================================================
 .ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+**/.ipynb_checkpoints/
 
-# Images / logs / outputs
-*.png
-*.jpg
-*.jpeg
-*.gif
+# Jupyter Notebook temporary files
+.virtual_documents/
+
+# ============================================================================
+# PYTHON
+# ============================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+.env
+.virtualenv
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# ============================================================================
+# IDEs & EDITORS
+# ============================================================================
+# VSCode
+.vscode/
+.history/
+
+# PyCharm
+.idea/
+*.iml
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ============================================================================
+# OPERATING SYSTEM
+# ============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================================================
+# LOGS & TEMPORARY FILES
+# ============================================================================
 *.log
+logs/
+*.tmp
+*.temp
+temp/
+tmp/
 
-# Other library-specific folders
-src/catboost_info/
+# ============================================================================
+# OPTUNA & MLFLOW
+# ============================================================================
+mlruns/
+.optuna/
+optuna.db
+*.db
+*.sqlite
+
+# ============================================================================
+# IMAGES & MEDIA (if auto-generated)
+# ============================================================================
+# Uncomment if you want to exclude images
+# *.png
+# *.jpg
+# *.jpeg
+# *.gif
+# *.bmp
+# *.svg
+
+# But keep specific image folders (uncomment if needed)
+# !assets/*.png
+# !docs/images/
+
+# ============================================================================
+# MISC
+# ============================================================================
+.env.local
+.env.*.local
+*.bak
+*.swp
+*.swo
+*.orig
+*.rej
+*.backup
+*.old
+*.~*
+# End of .gitignore
