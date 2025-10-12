@@ -1,0 +1,25 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Dataset / cache
+dataset/
+cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Images / logs / outputs
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.log
+
+# Other library-specific folders
+src/catboost_info/
